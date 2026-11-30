@@ -15,7 +15,6 @@ body {
     padding-top: 40px;
 }
 
-/* Menú principal */
 .menu-container {
     display: flex;
     gap: 28px;
@@ -50,7 +49,6 @@ body {
     background-color: #8bc300;
 }
 
-/* Tarjetas de formularios */
 .card-container {
     background-color: #ffffff;
     width: 100%;
@@ -109,7 +107,6 @@ body {
     background-color: #0069d9;
 }
 
-/* Resultados */
 .resultados {
     margin-top: 22px;
     text-align: left;
