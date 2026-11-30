@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Menú Principal{% endblock %}
+
+{% block content %}
+<main class="menu-container">
+    <a href="{{ url_for('ejercicio1') }}" class="btn-menu btn-ejercicio1">
+        Ejercicio 1
+    </a>
+    <a href="{{ url_for('ejercicio2') }}" class="btn-menu btn-ejercicio2">
+        Ejercicio 2
+    </a>
+</main>
+{% endblock %}

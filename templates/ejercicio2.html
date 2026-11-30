@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Ejercicio 2 - Inicio de sesión{% endblock %}
+
+{% block content %}
+<main class="card-container">
+    <h1>Inicio de sesión</h1>
+
+    <form method="POST" action="{{ url_for('ejercicio2') }}" class="formulario">
+        <label for="usuario">Ingresa tu nombre</label>
+        <input type="text" id="usuario" name="usuario" required>
+
+        <label for="contrasena">Ingresa tu contraseña</label>
+        <input type="password" id="contrasena" name="contrasena" required>
+
+        <button type="submit" class="btn-primary">Verificar</button>
+    </form>
+
+    {% if mensaje %}
+    <section class="resultados">
+        <p>{{ mensaje }}</p>
+    </section>
+    {% endif %}
+</main>
+{% endblock %}
